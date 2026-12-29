@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-ignore-why"
+version = "0.1.0"
+description = "Read-only Git ignore explanations with matching rule provenance"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+git-ignore-why = "git_ignore_why.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
